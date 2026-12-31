@@ -1,0 +1,619 @@
+/* Refinements · visual rhythm, native image proportions, quieter documentary palette. */
+
+/* Real project assets fill their frames at their original proportions.
+   No fixed-size colored holder, no padding bars and no stretching. */
+.project-image,
+.featured-project .project-image,
+.project .project-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  aspect-ratio: auto;
+  background: transparent;
+}
+.project-image > img,
+.featured-project .project-image > img,
+.project .project-image > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.featured-project .project-image { align-self: center; }
+.project .project-image { border-radius: 16px 16px 0 0; }
+.project .project-image > img { border-radius: inherit; }
+.project > .recent-cover { display:flex; min-height:0; aspect-ratio:1586 / 992; border-radius:16px 16px 0 0; }
+.project-grid + .featured-project { margin-top:28px; }
+
+/* A film poster is portrait; a software cover is landscape. The selected-work
+   strip keeps its rhythm while the actual image edge owns the frame. */
+.selected-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1586 / 992;
+  border: 0;
+  background: none;
+  border-radius: 0;
+  overflow: visible;
+  display: grid;
+  place-items: center;
+}
+.selected-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 7px;
+  box-shadow: 0 3px 9px rgba(87,61,45,.09);
+}
+.selected-image.film-preview img {
+  width: 46.875%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 5px;
+}
+.selected-card { justify-content: space-between; }
+
+/* Films: soft blue-lavender watercolor rather than muddy gray-brown.
+   Posters sit beside the copy, in a precisely fitted portrait frame. */
+.film-section {
+  background: linear-gradient(145deg, #e1ebf1 0%, #eeedf6 48%, #faf1f2 100%);
+  border-block: 1px solid rgba(151,162,185,.24);
+}
+.film-section .section-heading .eyebrow { color: #465f78; }
+.film-grid { align-items: start; gap: 22px; }
+.film {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 17px;
+  padding: 15px;
+  border: 1px solid #c7cbd6;
+  border-radius: 19px;
+  background: rgba(255,253,247,.97);
+  box-shadow: 0 8px 24px rgba(60,71,98,.065);
+  align-items: start;
+}
+.film-image {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  display: block;
+  padding: 0;
+  align-self: start;
+  background: transparent;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.film-image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  box-shadow: none;
+  border-radius: inherit;
+}
+.film-body { padding: 4px 3px 6px 0; min-width: 0; }
+.film-body .project-meta { font-size: .74rem; }
+.film-body h3 { font-size: clamp(1.75rem, 2.7vw, 2.35rem); }
+.film-body .film-award {
+  background: #edf0f5;
+  border-left-color: #8d9cb9;
+}
+.film-body .film-award strong { color: #465b76; }
+.film-body .film-button { max-width: 100%; }
+.film-body details { font-size: .87rem; }
+
+/* Supporting media is also intrinsically sized rather than letterboxed. */
+.fellowship-photo img, .competition-media > figure img {
+  width: 100%; height: auto; max-height: none; aspect-ratio: auto;
+  object-fit: contain;
+}
+.venture-preview img { height: auto; max-height: none; background: transparent; }
+.creative-grid article > figure {
+  display: block; height: auto; min-height: 0; background: transparent;
+}
+.creative-grid article > figure img { width: 100%; height: auto; object-fit: contain; }
+.media-single img { width: auto; height: auto; max-width: 100%; max-height: 350px; object-fit: contain; }
+
+/* A delicate painted interlude between each chapter. The landscape and sticker
+   sheets are original artwork, rendered as sprites without decorative content
+   interrupting the portfolio's text or photographs. */
+.section-transition {
+  position: relative;
+  width: min(1170px, calc(100% - 64px));
+  height: clamp(70px, 8.5vw, 115px);
+  margin: -8px auto 0;
+  isolation: isolate;
+  pointer-events: none;
+  overflow: visible;
+}
+.landscape-band {
+  position: absolute;
+  inset: 0;
+  background: url('assets/watercolor-landscapes.png') no-repeat;
+  background-size: 100% 300%;
+  opacity: .83;
+  -webkit-mask-image: linear-gradient(90deg, transparent, black 5%, black 95%, transparent);
+  mask-image: linear-gradient(90deg, transparent, black 5%, black 95%, transparent);
+}
+.band-meadow { background-position: center 0%; }
+.band-sunset { background-position: center 50%; }
+.band-lake { background-position: center 100%; }
+.scene-sticker {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  width: clamp(64px, 8.1vw, 111px);
+  aspect-ratio: 1;
+  background: url('assets/watercolor-stickers.png') no-repeat;
+  background-size: 300% 200%;
+  filter: drop-shadow(0 3px 4px rgba(80,61,45,.10));
+  translate: 0 -50%;
+}
+.sticker-book-cat { background-position: 0% 0%; }
+.sticker-bouquet { background-position: 50% 0%; }
+.sticker-star { background-position: 100% 0%; }
+.sticker-sleepy-cat { background-position: 0% 100%; }
+.sticker-butterfly { background-position: 50% 100%; }
+.sticker-sunflower { background-position: 100% 100%; }
+.scene-sticker.left { left: 5%; rotate: -7deg; }
+.scene-sticker.right { right: 6%; rotate: 8deg; }
+.transition-film .landscape-band { opacity: .63; }
+.transition-contact .scene-sticker { rotate: 5deg; }
+
+/* Interludes introduce gentle rhythm without doubling section spacing. */
+.section-transition + .section { padding-top: max(40px, 4vw); }
+.section-transition + .film-section > .section,
+.section-transition + .about-section > .section,
+.section-transition + .contact-section > .section { padding-top: max(42px, 4vw); }
+
+@media (max-width: 1050px) {
+  .film-grid { grid-template-columns: 1fr; }
+  .film { grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 23px; padding: 20px; }
+  .film-image { max-width: 290px; }
+}
+@media (max-width: 700px) {
+  .featured-project .project-image, .project .project-image { height: auto; aspect-ratio: auto; }
+  .selected-image { height: auto; aspect-ratio: 1586 / 992; }
+  .film { grid-template-columns: minmax(0, 38fr) minmax(0, 62fr); padding: 13px; gap: 13px; }
+  .film-image, .film-image img { height: auto; min-height: 0; }
+  .film-body h3 { font-size: 1.9rem; }
+  .section-transition { width: calc(100% - 36px); height: 82px; margin-top: -8px; }
+  .scene-sticker { width: 74px; }
+  .section-transition + .section,
+  .section-transition + .film-section > .section,
+  .section-transition + .about-section > .section,
+  .section-transition + .contact-section > .section { padding-top: 30px; }
+}
+@media (max-width: 480px) {
+  .film { grid-template-columns: 1fr; gap: 14px; padding: 15px; }
+  .film-image { width: min(65%, 225px); margin-inline: auto; }
+  .film-body { padding: 2px 5px 6px; }
+  .film-body .project-meta { text-align: left; }
+  .section-transition { height: 66px; }
+  .scene-sticker { width: 61px; }
+}
+/* Selected Work — Al-Maram poster */
+
+.selected-image.film-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1586 / 992;
+    overflow: hidden;
+}
+
+.selected-image.film-preview img {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+
+/* Film cards */
+
+#films .film-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+#films .film {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+    align-items: start;
+    gap: 32px;
+    padding: 28px;
+}
+
+#films .film-image {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+#films .film-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+
+/* Poster and trophy column */
+
+.film-visuals {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+.film-trophy {
+    margin: 0;
+}
+
+.film-trophy img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.film-trophy figcaption {
+    text-align: center;
+    font-size: 0.82rem;
+    color: #78695e;
+    margin-top: 10px;
+}
+
+
+/* Film information */
+
+#films .film-body h3 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.film-recognition,
+.film-production {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #d8d5df;
+}
+
+.film-recognition h4,
+.film-production h4,
+.festival-journey h4 {
+    color: #465f78;
+    font-size: 1.15rem;
+    margin: 0 0 14px;
+}
+
+.film-recognition li {
+    margin-bottom: 12px;
+}
+
+
+/* International festivals */
+
+.festival-journey {
+    grid-column: 1 / -1;
+    padding-top: 24px;
+    border-top: 1px solid #d8d5df;
+}
+
+.festival-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.festival-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 7px;
+    padding: 22px 15px;
+    background: #f1eff5;
+    border: 1px solid #ded9e6;
+    border-radius: 12px;
+}
+
+.festival-item strong {
+    color: #465f78;
+    font-size: 1rem;
+}
+
+.festival-item span {
+    color: #78695e;
+    font-size: 0.85rem;
+}
+
+.festival-item small {
+    font-size: 0.75rem;
+    color: #78695e;
+}
+
+.festival-note {
+    font-size: 0.85rem;
+    margin-bottom: 26px;
+}
+
+.festival-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.festival-tags span,
+.festival-tags a {
+    padding: 7px 13px;
+    border: 1px solid #d8d5df;
+    background: #faf8f3;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    color: #465f78;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+
+    #films .film {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 24px;
+    }
+
+    #films .film-image,
+    .film-trophy {
+        width: min(100%, 340px);
+        margin-inline: auto;
+    }
+
+    .festival-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .festival-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Expandable festival journey */
+
+.festival-journey > summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    list-style: none;
+    color: #465f78;
+    font-size: 1.15rem;
+    font-weight: 600;
+    padding: 8px 0;
+}
+
+.festival-journey > summary::-webkit-details-marker {
+    display: none;
+}
+
+.festival-journey > summary::after {
+    content: "+";
+    font-size: 1.5rem;
+    color: #92986c;
+}
+
+.festival-journey[open] > summary::after {
+    content: "−";
+}
+
+.festival-journey[open] > summary {
+    margin-bottom: 20px;
+}
+
+.festival-journey > summary:hover {
+    color: #254e50;
+}
+
+
+/* Duolingo English Test */
+
+.language-card {
+    width: calc(100% - 48px);
+    max-width: 1160px;
+    margin: 40px auto;
+    padding: 32px;
+    box-sizing: border-box;
+    border: 1px solid #d6d5bd;
+    border-radius: 22px;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #e5ecd7 0%,
+            transparent 55%
+        ),
+        #fcf8ee;
+}
+
+.language-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.language-header h3 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: #503c35;
+    margin: 8px 0;
+}
+
+.duo-character {
+    width: 180px;
+    max-width: 30%;
+    height: auto;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    transform: rotate(7deg);
+    transition: transform 0.3s ease;
+}
+
+.duo-character:hover {
+    transform: rotate(0deg) translateY(-8px);
+}
+
+.language-score {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.language-score strong {
+    font-size: 4rem;
+    line-height: 1.2;
+    color: #254e50;
+}
+
+.language-score span {
+    color: #78695e;
+    font-size: 1.1rem;
+}
+
+.language-results {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.language-result {
+    padding: 20px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.language-result.speaking {
+    background: #e8eddc;
+    color: #254e50;
+}
+
+.language-result.production {
+    background: #f2e6df;
+    color: #503c35;
+}
+
+.language-result strong {
+    font-size: 2rem;
+}
+
+.language-result small {
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.score-track {
+    height: 6px;
+    border-radius: 20px;
+    background: #00000010;
+    overflow: hidden;
+}
+
+.score-track div {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.speaking .score-track div {
+    background: #8ba476;
+}
+
+.production .score-track div {
+    background: #c69b88;
+}
+
+.language-note {
+    font-size: 0.85rem;
+    color: #78695e;
+    margin-top: 20px;
+}
+
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    .language-card {
+        width: calc(100% - 32px);
+        margin: 28px auto;
+        padding: 20px;
+    }
+
+    .language-header {
+        gap: 12px;
+    }
+
+    .duo-character {
+        width: 100px;
+    }
+
+    .language-score strong {
+        font-size: 3rem;
+    }
+
+    .language-results {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .language-result {
+        padding: 16px;
+    }
+}
+/* Duolingo certificate link */
+
+.certificate-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 24px;
+    padding: 12px 22px;
+    background: #e8eddc;
+    color: #254e50;
+    border: 1px solid #b8c99b;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.certificate-link:hover {
+    background: #254e50;
+    color: #fff8ee;
+    transform: translateY(-3px);
+}
