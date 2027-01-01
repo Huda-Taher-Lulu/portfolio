@@ -69,10 +69,6 @@
 }
 .selected-card { justify-content: space-between; }
 
-/* A concise introduction follows the hero; detailed qualifications stay later. */
-#about > .section { padding-block: clamp(32px, 5vw, 58px); }
-#about .about-intro { margin-bottom: 0; }
-
 /* Films: soft blue-lavender watercolor rather than muddy gray-brown.
    Posters sit beside the copy, in a precisely fitted portrait frame. */
 .film-section {
