@@ -37,12 +37,5 @@
       status.textContent = 'Opening your email app with a draft. Review it before sending.';
       window.location.href = `mailto:hudatlulu@gmail.com?subject=${draft.subject}&body=${draft.body}`;
     });
-    const gmail = document.querySelector('#open-gmail');
-    if (gmail) gmail.addEventListener('click', () => {
-      const draft = draftValues();
-      if (!draft) return;
-      status.textContent = 'Opening Gmail with a draft. Review it before sending.';
-      window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=hudatlulu%40gmail.com&su=${draft.subject}&body=${draft.body}`, '_blank', 'noopener,noreferrer');
-    });
   }
 })();
