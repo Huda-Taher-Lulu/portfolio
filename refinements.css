@@ -26,7 +26,7 @@
 .project .project-image { border-radius: 16px 16px 0 0; }
 .project .project-image > img { border-radius: inherit; }
 .project > .recent-cover { display:flex; min-height:0; aspect-ratio:1586 / 992; border-radius:16px 16px 0 0; }
-.project-grid + .featured-project { margin-top:28px; }
+.featured-project + .project-grid { margin-top: 28px; }
 
 /* A film poster is portrait; a software cover is landscape. The selected-work
    strip keeps its rhythm while the actual image edge owns the frame. */
@@ -50,16 +50,28 @@
   border-radius: 7px;
   box-shadow: 0 3px 9px rgba(87,61,45,.09);
 }
+/* Keep the same thumbnail frame without cropping the film laurels. */
+.selected-image.film-preview {
+  position: relative;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #151210;
+  box-shadow: 0 3px 9px rgba(87,61,45,.09);
+}
 .selected-image.film-preview img {
-  width: 46.875%;
-  height: auto;
-  max-width: 100%;
-  aspect-ratio: 3 / 4;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  object-position: center;
-  border-radius: 5px;
+  border-radius: inherit;
+  box-shadow: none;
 }
 .selected-card { justify-content: space-between; }
+
+/* A concise introduction follows the hero; detailed qualifications stay later. */
+#about > .section { padding-block: clamp(32px, 5vw, 58px); }
+#about .about-intro { margin-bottom: 0; }
 
 /* Films: soft blue-lavender watercolor rather than muddy gray-brown.
    Posters sit beside the copy, in a precisely fitted portrait frame. */
@@ -204,25 +216,6 @@
   .section-transition { height: 66px; }
   .scene-sticker { width: 61px; }
 }
-/* Selected Work — Al-Maram poster */
-
-.selected-image.film-preview {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    aspect-ratio: 1586 / 992;
-    overflow: hidden;
-}
-
-.selected-image.film-preview img {
-    width: auto;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
-    aspect-ratio: auto;
-    object-fit: contain;
-}
-
 
 /* Film cards */
 
