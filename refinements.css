@@ -148,7 +148,7 @@
 .landscape-band {
   position: absolute;
   inset: 0;
-  background: url('assets/watercolor-landscapes.png') no-repeat;
+  background: url('assets/watercolor-landscapes.webp') no-repeat;
   background-size: 100% 300%;
   opacity: .83;
   -webkit-mask-image: linear-gradient(90deg, transparent, black 5%, black 95%, transparent);
@@ -164,7 +164,7 @@
   top: 50%;
   width: clamp(64px, 8.1vw, 111px);
   aspect-ratio: 1;
-  background: url('assets/watercolor-stickers.png') no-repeat;
+  background: url('assets/watercolor-stickers.webp') no-repeat;
   background-size: 300% 200%;
   filter: drop-shadow(0 3px 4px rgba(80,61,45,.10));
   translate: 0 -50%;
@@ -606,3 +606,62 @@
     color: #fff8ee;
     transform: translateY(-3px);
 }
+
+/* Portfolio audit refinements: keep the existing watercolor identity. */
+.nav-links { gap: clamp(12px, 2.1vw, 30px); }
+.nav-links a { font-size: .82rem; }
+.hero-content h1 {
+    font-size: clamp(2.65rem, 4.45vw, 4.5rem);
+    line-height: 1.02;
+    max-width: 17ch;
+    letter-spacing: -.045em;
+    margin-bottom: 18px;
+}
+.hero-content h1 em::after { height: 5px; bottom: 2px; }
+.hero-tagline { font-style: italic; color: var(--muted); font-size: .95rem; margin-top: 8px; }
+.hero-identity span { font-size: .95rem; }
+.evidence-strip { padding-block: 20px; }
+.evidence-grid span { line-height: 1.4; }
+.evidence-grid strong { font-size: clamp(2.15rem, 4vw, 3.3rem); }
+.about-intro.about-intro-compact { grid-template-columns: 1fr; gap: 0; }
+.education-context { color: var(--muted); margin-bottom: 18px; max-width: 80ch; font-size: .93rem; }
+.education { min-width: 0; scroll-margin-top: 100px; }
+.case-summary p, .film-production p { margin-top: 9px; }
+.case-summary p:first-child { margin-top: 0; }
+.case-summary strong, .film-production strong { color: var(--teal); }
+/* Keep the original Al-Maram poster fully visible; the Tahaddi preview hides its long promotional paragraph. */
+#films .film-poster-tahaddi { position: relative; overflow: hidden; background: #080b0c; }
+#films .film-poster-tahaddi img { display: block; width: 100%; height: auto; }
+#films .film-poster-tahaddi::after {
+    content: ''; position: absolute; pointer-events: none;
+    left: 0; right: 0; top: 60.3%; height: 8.1%;
+    background: linear-gradient(180deg, #080b0c 0%, #080b0c 100%);
+}
+#films .film-trophy { max-width: 280px; width: 100%; margin-inline: auto; }
+.webmail-button { margin-inline-start: 8px; }
+@media (max-width: 850px) {
+    .nav-links { gap: 12px; }
+    .nav-links a { font-size: .78rem; letter-spacing: 0; }
+}
+@media (max-width: 700px) {
+    .nav-links { gap: 0; }
+    .nav-links a { font-size: .88rem; }
+    .hero-content h1 { font-size: clamp(2.3rem, 9.2vw, 3.4rem); line-height: 1.06; max-width: 100%; letter-spacing: -.035em; }
+    .hero-inner { padding-top: 80px; }
+    .hero-illustration { background-size: auto 100%; background-position: 64% bottom; }
+    .hero-illustration::after { background: linear-gradient(180deg, #fff6eb 0%, rgba(255,246,235,.97) 39%, rgba(255,246,235,.70) 63%, rgba(255,246,235,0) 88%); }
+    .evidence-grid strong { font-size: 2rem; }
+    .education { overflow: visible; padding: 16px; }
+    .education table { min-width: 0; display: block; width: 100%; }
+    .education thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+    .education tbody { display: grid; gap: 12px; }
+    .education tbody tr { display: grid; grid-template-columns: minmax(0,1fr); border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: #fffaf0; }
+    .education tbody th, .education tbody td { display: block; width: 100%; min-width: 0; padding: 6px 0; border-bottom: 0; overflow-wrap: anywhere; }
+    .education tbody th { font-size: 1rem; }
+    .education tbody td:nth-of-type(1) { color: var(--muted); font-size: .85rem; }
+    .education tbody td:nth-of-type(2) { border-top: 1px solid #e8d7c3; padding-top: 10px; }
+    .webmail-button { margin-inline-start: 0; }
+}
+
+/* Vector lettering reproduces the handwritten wordmark on every device. */
+.brand-mark { display: block; width: 2.75em; height: auto; object-fit: contain; }

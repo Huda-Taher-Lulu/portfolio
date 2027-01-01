@@ -14,4 +14,4 @@ Open `index.html` directly in a browser. No build step, dependencies or internet
 - `script.js`: responsive navigation and the contact form's local email-draft behaviour.
 - `assets/`: Huda's original files plus the original, generated watercolor hero artwork in `watercolor-world.png` and the decorative sheets `watercolor-landscapes.png` and `watercolor-stickers.png`.
 
-The contact form opens a draft in an email app; it does not submit information to a server. Dukkani and Your Legal Guide use the supplied showcase artwork. The six project cards follow the requested order, with FocusFlow retained as additional work.
+The contact form opens a draft in either the visitor's email app or Gmail; it does not submit information to a server. FocusFlow is the featured Android project, and Al-Maram, FocusFlow and Qatra are highlighted in Selected work. The six original project cards remain available. Large site images are served as WebP, with original source images retained. The site uses compressed WOFF fonts and a PDF version of the public CV.

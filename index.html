@@ -5,10 +5,17 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta
-        content="Huda Taher Lulu — filmmaker, developer, product designer and storyteller from Gaza, Palestine. Selected work, creative projects and milestones."
-        name="description" />
-    <title>Huda Taher Lulu | A little world of big ideas</title>
+    <meta name="description" content="Huda Taher Lulu, award-winning documentary director and Android developer in Gaza. Explore films, software projects, leadership and academic achievements." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Huda Taher Lulu | Filmmaker &amp; Android Developer" />
+    <meta property="og:description" content="Award-winning documentary films, Android development, product design and community leadership from Gaza, Palestine." />
+    <meta property="og:url" content="https://huda-taher-lulu.github.io/portfolio/" />
+    <meta property="og:image" content="https://huda-taher-lulu.github.io/portfolio/assets/Al%20Maram.png" />
+    <meta property="og:image:alt" content="Al-Maram documentary thumbnail with international festival awards" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://huda-taher-lulu.github.io/portfolio/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f7ead5'/%3E%3Ctext x='31' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='45' font-weight='bold' fill='%23254e50'%3Eh%3C/text%3E%3Ccircle cx='49' cy='44' r='4' fill='%23cb9a31'/%3E%3C/svg%3E" />
+    <title>Huda Taher Lulu | Filmmaker &amp; Android Developer</title>
     <link href="style.css" rel="stylesheet" />
     <link href="refinements.css" rel="stylesheet" />
 </head>
@@ -17,16 +24,18 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header" id="home">
         <nav aria-label="Main navigation" class="container navigation">
-            <a aria-label="Huda Lulu, home" class="brand" href="#home">huda<span>.</span><i aria-hidden="true">✦</i></a>
+            <a aria-label="Huda Lulu, home" class="brand" href="#home"><img class="brand-mark" src="assets/brand-mark.svg" alt="Huda" width="5614" height="1788" /><i aria-hidden="true">✦</i></a>
             <button aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation" class="nav-toggle"
                 type="button"><span></span><span></span><span></span></button>
             <ul class="nav-links" id="nav-links">
-    <li><a href="#selected">Work</a></li>
-    <li><a href="#films">Film</a></li>
-    <li><a href="#leadership">Milestones</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a class="nav-contact" href="#contact">Contact</a></li>
-</ul>
+                <li><a href="#selected">Work</a></li>
+                <li><a href="#films">Film</a></li>
+                <li><a href="#work">Projects</a></li>
+                <li><a href="#leadership">Milestones</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a class="nav-contact" href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
     <main id="main-content">
@@ -36,308 +45,57 @@
             <div class="container hero-inner">
                 <div class="hero-content">
                     <p class="handwritten hero-greeting">Hello, I’m Huda! <span aria-hidden="true">✧</span></p>
-                    <h1 id="hero-title">A little world<br class="hero-break" /> of <em>big ideas<span>.</span></em></h1>
-                    <p class="hero-identity">Huda Taher Lulu<br /><span>Filmmaker, developer &amp; storyteller.</span>
-                    </p>
-                    <p class="hero-intro">I build, create, and tell stories that matter — connecting technology, design,
-                        and human stories.</p>
+                    <h1 id="hero-title">Award-winning <em>documentary director</em> &amp; Android developer<span>.</span></h1>
+                    <p class="hero-identity">Huda Taher Lulu<br /><span>Mobile Application Design &amp; Programming student at UCAS, Gaza.</span></p>
+                    <p class="hero-intro">I build accessible digital experiences and tell human stories through film, connecting technology, design and education.</p>
+                    <p class="hero-tagline">A little world of big ideas.</p>
                     <div class="actions"><a class="button primary" href="#selected">Explore my work <span
                                 aria-hidden="true">→</span></a><a class="about-link" href="#about">About me <span
                                 aria-hidden="true">↗</span></a></div>
-                    <div aria-label="Professional profiles" class="profile-links"><a
-                            href="https://github.com/Huda-Taher-Lulu" rel="noopener noreferrer" target="_blank">GitHub
-                            ↗</a><a href="https://www.linkedin.com/in/huda-taher-lulu-98a1a2396/"
-                            rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a
-                            href="https://www.behance.net/Huda_Lulu" rel="noopener noreferrer" target="_blank">Behance
-                            ↗</a></div>
                 </div>
                 <figure class="hero-portrait">
-                    <div class="portrait-frame"><img
+                    <div class="portrait-frame"><img fetchpriority="high" decoding="async"
                             alt="Portrait of Huda Taher Lulu wearing a patterned hijab and black blazer" height="1254"
                             src="assets/huda-profile.jpeg" width="1254" /></div>
                     <figcaption>Gaza, Palestine <span aria-hidden="true">✦</span></figcaption>
                 </figure>
             </div>
         </section>
+        <div class="evidence-strip" id="milestones">
+            <div class="container evidence-grid">
+                <div><strong>2&times;</strong><span>Best Documentary<br />ConnectHER &amp; Bridge of Peace</span></div>
+                <div><strong>Fellow</strong><span>ConnectHER's inaugural cohort<br />Representing Gaza</span></div>
+                <div><strong>22</strong><span>Young filmmakers mentored</span></div>
+                <div><strong>93.57%</strong><span>UCAS cumulative average</span></div>
+            </div>
+        </div>
         <section aria-labelledby="selected-title" class="selected-work container" id="selected">
             <div class="selected-heading">
                 <h2 id="selected-title">Selected work</h2><span aria-hidden="true"></span>
             </div>
             <div class="selected-grid">
                 <a class="selected-card" href="#al-maram">
-                    <div class="selected-image film-preview"><img alt="Al-Maram documentary thumbnail with international festival laurels"
-                            height="941" src="assets/Al Maram.png" width="1672" /></div>
+                    <div class="selected-image film-preview"><img loading="lazy" decoding="async" alt="Al-Maram documentary thumbnail with international festival laurels"
+                            height="900" src="assets/al-maram-thumbnail.webp" width="1600" /></div>
                     <div class="selected-card-text">
                         <div>
                             <h3>Al-Maram</h3>
-                            <p>Documentary filmmaking</p>
+                            <p>Two Best Documentary awards</p>
                         </div><span aria-hidden="true">↗</span>
                     </div>
                 </a>
-                <a class="selected-card" href="#dukkani">
-                    <div class="selected-image"><img
-                            alt="Dukkani retail point-of-sale and inventory management app: interface and brand showcase"
-                            height="992" src="assets/dukkani-showcase.png" width="1586" /></div>
-                    <div class="selected-card-text">
-                        <div>
-                            <h3>Dukkani</h3>
-                            <p>Retail POS &amp; inventory management</p>
-                        </div><span aria-hidden="true">↗</span>
-                    </div>
+                <a class="selected-card" href="#focusflow">
+                    <div class="selected-image"><img decoding="async" alt="FocusFlow Android app interfaces" loading="lazy" height="992" src="assets/focusflow-screens.webp" width="1586" /></div>
+                    <div class="selected-card-text"><div><h3>FocusFlow</h3><p>Implemented Android productivity app</p></div><span aria-hidden="true">&#8599;</span></div>
                 </a>
-                <a class="selected-card" href="#labena">
-
-                    <div class="selected-image">
-                        <img src="assets/labena-screens.png" alt="Labena mobile app">
-                    </div>
-
-                    <div class="selected-card-text">
-                        <div>
-                            <h3>Labena</h3>
-                            <p>Personalised mathematics learning</p>
-                        </div>
-
-                        <span aria-hidden="true">↗</span>
-                    </div>
-
+                <a class="selected-card" href="#qatra">
+                    <div class="selected-image"><img decoding="async" alt="Qatra blood donation coordination dashboard" loading="lazy" height="992" src="assets/qatra-dashboard.webp" width="1586" /></div>
+                    <div class="selected-card-text"><div><h3>Qatra</h3><p>UI/UX for a working donation platform</p></div><span aria-hidden="true">&#8599;</span></div>
                 </a>
             </div>
             <div class="selected-bottom"><a class="text-link" href="#work">Explore all projects <span
                         aria-hidden="true">→</span></a><a class="text-link" href="#films">Explore films <span
                         aria-hidden="true">→</span></a></div>
-        </section>
-        <div class="evidence-strip" id="milestones">
-            <div class="container evidence-grid">
-                <div><strong>93.57%</strong><span>UCAS cumulative average</span></div>
-                <div><strong>2</strong><span>Best Documentary awards</span></div>
-                <div><strong>22</strong><span>Young filmmakers mentored</span></div>
-                <div><strong>2nd</strong><span>At UCAS, IEEEXtreme*</span></div>
-            </div>
-            <p class="container evidence-note">*Provisional competition result before the contest closed.</p>
-        </div>
-        <!-- Selected technology and design projects -->
-        <div aria-hidden="true" class="section-transition transition-work">
-            <div class="landscape-band band-meadow"></div><span class="scene-sticker sticker-book-cat right"></span>
-        </div>
-        <section aria-labelledby="work-title" class="section container" id="work">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">Technology &amp; design</p>
-                    <h2 id="work-title">Selected projects.</h2>
-                </div>
-                <p>From research and interface design to working software, built around practical problems.</p>
-            </div>
-
-            <article class="featured-project" id="focusflow">
-                <figure class="project-image">
-                    <img alt="FocusFlow mobile app interface showing focus sessions, tasks, progress and settings"
-                        height="992" src="assets/focusflow-screens.png" width="1586" />
-                </figure>
-                <div class="featured-body">
-                    <p class="project-meta"><span class="status">Implemented app</span> <span>2026</span></p>
-                    <h3>FocusFlow</h3>
-                    <p class="project-subtitle">Digital wellbeing &amp; productivity</p>
-                    <p>I researched the distractions students and freelancers face, designed the experience in Figma and
-                        built a native Android app for intentional focus sessions.</p>
-                    <ul aria-label="Technologies" class="tool-list">
-                        <li>Java</li>
-                        <li>XML</li>
-                        <li>SQLite</li>
-                        <li>SharedPreferences</li>
-                        <li>Figma</li>
-                    </ul>
-                    <details>
-                        <summary>My contribution</summary>
-                        <p>Interviewed users, compared existing products and mapped session flows. Created a component
-                            library and high-fidelity prototype with accessible navigation. Implemented customisable
-                            timers, ambient sounds and focus statistics, storing data and preferences offline.</p>
-                    </details>
-                    <a class="text-link" href="https://github.com/Huda-Taher-Lulu/FocusFlowFinalProject"
-                        rel="noopener noreferrer" target="_blank">View repository <span aria-hidden="true">↗</span></a>
-                </div>
-            </article>
-
-            <div class="project-grid">
-                <article class="project" id="dukkani">
-                    <figure class="project-image"><img
-                            alt="Dukkani retail point-of-sale and inventory management app: interface and brand showcase"
-                            height="992" loading="lazy" src="assets/dukkani-showcase.png" width="1586" /></figure>
-                    <div class="project-content">
-                        <p class="project-meta">Android capstone · In development</p>
-                        <h3>Dukkani</h3>
-                        <p>An Arabic-first point-of-sale and inventory management app designed around the everyday needs
-                            of merchants in Gaza.</p>
-                        <ul class="tool-list">
-                            <li>Java</li>
-                            <li>Room</li>
-                            <li>Android</li>
-                        </ul><a class="text-link" href="https://github.com/Huda-Taher-Lulu/gaza-pos-220253814-220255224"
-                            rel="noopener noreferrer" target="_blank">View repository <span
-                                aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="project" id="squad">
-                    <figure class="project-image">
-                        <img alt="SQUAD Android project screenshot" height="992" loading="lazy"
-                            src="assets/squad-screens.png" width="1586" />
-                    </figure>
-                    <div class="project-content">
-                        <p class="project-meta"><span class="status">Completed coursework</span><span>2026</span></p>
-                        <h3>SQUAD</h3>
-                        <p class="project-subtitle">Local player management</p>
-                        <p>Android coursework implementing a player list and add-player screen with team assignment,
-                            photo input and local persistence.</p>
-                        <ul class="tool-list">
-                            <li>Java</li>
-                            <li>Room</li>
-                            <li>LiveData</li>
-                        </ul>
-                        <details>
-                            <summary>My contribution</summary>
-                            <p>Implemented the list and input flows using the course's Room database architecture, with
-                                a repository and ViewModel. Added photo selection, validation, search and team
-                                filtering. The app was tested on an Android device.</p>
-                            <p>University coursework; no public repository link supplied.</p>
-                        </details>
-                    </div>
-                </article>
-                <article class="project" id="salam">
-                    <figure class="project-image">
-                        <img alt="Salam mental wellbeing mobile app interface and activities" height="992"
-                            loading="lazy" src="assets/salam-screens.png" width="1586" />
-                    </figure>
-                    <div class="project-content">
-                        <p class="project-meta"><span class="status">Design prototype</span><span>2023 &amp; 2026</span>
-                        </p>
-                        <h3>Salam <span class="arabic" dir="rtl" lang="ar">سلام</span></h3>
-                        <p class="project-subtitle">Mental wellbeing</p>
-                        <p>Co-created a self-assessment and daily wellbeing concept, reaching the final of the A.M.
-                            Qattan Foundation's November Hackathon in 2023.</p>
-                        <ul class="tool-list">
-                            <li>Figma</li>
-                            <li>UX research</li>
-                            <li>Accessibility</li>
-                        </ul>
-                        <details>
-                            <summary>My contribution &amp; evolution</summary>
-                            <p>Co-designed a prototype with personalised daily tasks and a way to contact mental health
-                                professionals. In 2026 I independently revisited the design for UCAS, analysing
-                                competitors, developing personas and user stories, mapping information architecture and
-                                defining accessibility guidelines.</p>
-                        </details>
-                        <a class="text-link"
-                            href="https://www.figma.com/design/3MNxYMorkBFwf0zB1gsV4p/%D8%B3%D9%84%D8%A7%D9%85---%D9%85%D8%AD%D8%AF%D8%AB?node-id=0-1&amp;t=PVDeNpDDO0VSgyjz-1"
-                            rel="noopener noreferrer" target="_blank">View Figma design <span
-                                aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="project" id="labena">
-                    <figure class="project-image">
-                        <img alt="Labena app screens" height="992" loading="lazy" src="assets/labena-screens.png"
-                            width="1586" />
-                    </figure>
-                    <div class="project-content">
-                        <p class="project-meta"><span class="status">In development</span><span>2026</span></p>
-                        <h3>Labena <span class="arabic" dir="rtl" lang="ar">لَبِنة</span></h3>
-                        <p class="project-subtitle">Personalised mathematics learning</p>
-                        <p>Independent design and Android development for Palestinian fourth-grade pupils. Created 87
-                            Figma screens across 12 sections around an assessment-guided learning path.</p>
-                        <ul class="tool-list">
-                            <li>Figma</li>
-                            <li>Java</li>
-                            <li>XML</li>
-                        </ul>
-                        <details>
-                            <summary>My contribution &amp; progress</summary>
-                            <p>Designed visual explanations, contextual hints and practice activities. Implemented and
-                                tested the splash and login screens on an Android device. The full learning application
-                                is not yet complete.</p>
-                        </details>
-                        <a class="text-link"
-                            href="https://www.figma.com/design/AbhVFD3RqH4A6OXEl8JdMk/Labena--2nd-year-project----Huda-Lulu?node-id=0-1"
-                            rel="noopener noreferrer" target="_blank">View Figma design <span
-                                aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="project" id="legal-guide">
-                    <figure class="project-image"><img
-                            alt="Your Legal Guide interactive legal-awareness website and interface showcase"
-                            height="992" loading="lazy" src="assets/legal-guide-showcase.png" width="1586" /></figure>
-                    <div class="project-content">
-                        <p class="project-meta">Ensaf hackathon · Interactive prototype</p>
-                        <h3>Your Legal Guide</h3>
-                        <p>A guided legal-awareness prototype that helps displaced people understand their rights,
-                            identify next steps and request anonymous consultations.</p>
-                        <ul class="tool-list">
-                            <li>UX design</li>
-                            <li>Prototyping</li>
-                            <li>Social impact</li>
-                        </ul><a class="text-link" href="https://haqqak-ensaf-demo-27.burlyfawn9.chatgpt.site/"
-                            rel="noopener noreferrer" target="_blank">Explore the prototype <span
-                                aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-                <article class="project" id="qatra">
-                    <figure class="project-image">
-                        <img alt="Qatra Arabic blood donation coordination dashboard" height="992" loading="lazy"
-                            src="assets/qatra-dashboard.png" width="1586" />
-                    </figure>
-                    <div class="project-content">
-                        <p class="project-meta"><span class="status">Working website · testing</span><span>2026</span>
-                        </p>
-                        <h3>Qatra <span class="arabic" dir="rtl" lang="ar">قطرة</span></h3>
-                        <p class="project-subtitle">Blood donation coordination</p>
-                        <p>UI/UX designer in an eight-person Code Map 2 team. Designed workflows connecting donors,
-                            blood banks, hospitals and the Ministry of Health.</p>
-                        <ul class="tool-list">
-                            <li>Figma</li>
-                            <li>User research</li>
-                            <li>Prototyping</li>
-                        </ul>
-                        <details>
-                            <summary>My contribution &amp; outcome</summary>
-                            <p>Worked with a fellow designer on wireframes, interactive prototypes and the complete
-                                website screens, and collaborated with developers on implementation. We presented the
-                                working site at the final showcase; Ministry of Health representatives expressed
-                                willingness to adopt it in Gaza. Testing is ongoing, not confirmed adoption.</p>
-                        </details>
-                        <a class="text-link" href="https://qatra-frontend-2-439bslp4c-qatra4.vercel.app/"
-                            rel="noopener noreferrer" target="_blank">Visit website <span
-                                aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-            </div>
-            <div class="project-archive">
-                <h3>Earlier technology work</h3>
-                <details class="archive-item">
-                    <summary><span>Robotics &amp; embedded systems</span><span>2021–2022</span></summary>
-                    <div class="archive-content">
-                        <img alt="AxiDraw pen plotter project presentation with construction and testing photographs"
-                            height="806" loading="lazy" src="assets/axi-draw-robot.png" width="1438" />
-                        <div>
-                            <p>At the A.M. Qattan Foundation Technology Club, I co-built a line-following robot and a
-                                remote-controlled ball collector in 2022. I helped select concepts, divide tasks,
-                                3D-print parts, assemble circuits and test both robots.</p>
-                            <p>Programmed Arduino Uno boards with infrared and ultrasonic sensors, controlled motors,
-                                integrated Bluetooth and built mobile controls in MIT App Inventor. In 2021 we built and
-                                programmed an AxiDraw-style pen plotter. All three machines were demonstrated at annual
-                                exhibitions.</p>
-                        </div>
-                    </div>
-                </details>
-                <details class="archive-item">
-                    <summary><span>Your Educational Counselor</span><span>2021</span></summary>
-                    <p>GenU Hackathon finalist. Analysed student needs and created a Figma prototype for scheduling,
-                        prioritising tasks and online teacher consultations. Organised by the A.M. Qattan Foundation and
-                        Gaza Sky Geeks.</p>
-                </details>
-                <details class="archive-item">
-                    <summary><span>COVID-19 awareness app</span><span>2021</span></summary>
-                    <p>Independently designed and programmed educational games with MIT App Inventor as a ninth-grade
-                        student, under a teacher's supervision. Won first place in the East Gaza Directorate of
-                        Education's interschool Safety Ambassadors Competition.</p>
-                </details>
-            </div>
         </section>
         <!-- Film work uses a distinct, quieter documentary palette. -->
         <div aria-hidden="true" class="section-transition transition-film">
@@ -360,12 +118,12 @@
                         <div class="film-visuals">
 
                             <figure class="film-image">
-                                <img src="assets/al-maram-poster.jpg" alt="Al-Maram documentary poster" width="3072"
-                                    height="4096" loading="lazy">
+                                <img decoding="async" src="assets/al-maram-poster.webp" alt="Al-Maram documentary poster" width="1500"
+                                    height="2000" loading="lazy">
                             </figure>
 
                             <figure class="film-trophy">
-                                <img src="assets/al-maram-trophy.png" alt="Golden Dove trophy" width="585" height="440"
+                                <img decoding="async" src="assets/al-maram-trophy.webp" alt="Golden Dove trophy" width="585" height="440"
                                     loading="lazy">
                                 <figcaption>
                                     Golden Dove Award — Bridge of Peace
@@ -435,12 +193,10 @@
                             </div>
 
                             <div class="film-production">
-                                <h4>Behind the Film</h4>
-                                <p>
-                                    Managed production from outline to final edit
-                                    amid power cuts and restricted access to equipment.
-                                    First screened at ConnectHER in 2025.
-                                </p>
+                                <h4>Behind the film</h4>
+                                <p><strong>Story:</strong> Maram, a Palestinian journalist and mother, continues reporting while facing displacement and separation from her children.</p>
+                                <p><strong>My role:</strong> Directed, produced, wrote and edited the documentary amid power cuts and limited equipment; used natural sound and an interview-led story.</p>
+                                <p><strong>Impact:</strong> First screened at ConnectHER in 2025; one of 21 Nazra finalists, with the travelling programme reaching 44+ Italian cities. Also a Voices of Women finalist.</p>
                             </div>
 
                         </div>
@@ -512,9 +268,9 @@
                     </article>
 
                     <article class="film">
-                        <figure class="film-image">
-                            <img alt="Original Tahaddi documentary poster featuring a student studying by candlelight"
-                                height="1920" loading="lazy" src="assets/tahaddi-poster.jpg" width="1440" />
+                        <figure class="film-image film-poster-tahaddi">
+                            <img decoding="async" alt="Original Tahaddi documentary poster featuring a student studying by candlelight"
+                                height="1920" loading="lazy" src="assets/tahaddi-poster.webp" width="1440" />
                         </figure>
                         <div class="film-body">
                             <p class="project-meta">Short documentary · 2025</p>
@@ -522,16 +278,14 @@
                             <p>My first-person account of preparing for the Palestinian Tawjihi examinations after two
                                 years of disrupted schooling during war and displacement.</p>
                             <p class="role">Director, producer, screenwriter, cinematographer &amp; editor</p>
-                            <div class="film-award"><strong>International finalist</strong><span>ConnectHER Film
-                                    Festival, 2026</span></div>
+                            <div class="film-award"><strong>39 finalists / 184 submissions</strong><span>ConnectHER Film Festival 2026 &middot; 31 countries</span></div>
                             <a class="button film-button" href="https://youtu.be/kmLgQVDSmEM?si=gc_JY8_e4n1KrEUg"
                                 rel="noopener noreferrer" target="_blank">Watch Tahaddi <span
                                     aria-hidden="true">↗</span></a>
                             <div class="film-recognition">
                                 <h4>Festival recognition</h4>
                                 <ul class="recognition-list">
-                                    <li>One of 39 finalists from 184 submissions across 31 countries at ConnectHER 2026.
-                                    </li>
+                                    <li>International finalist, ConnectHER Film Festival (2026).</li>
                                     <li>Final round of the 2026 Speak Truth to Power Student Video Contest (Kennedy Film
                                         Competition).</li>
                                     <li>Selected for screening at La Sur Real Film Festival.</li>
@@ -540,6 +294,217 @@
                         </div>
                     </article>
                 </div>
+            </div>
+        </section>
+        <!-- Selected technology and design projects -->
+        <div aria-hidden="true" class="section-transition transition-work">
+            <div class="landscape-band band-meadow"></div><span class="scene-sticker sticker-book-cat right"></span>
+        </div>
+        <section aria-labelledby="work-title" class="section container" id="work">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Technology &amp; design</p>
+                    <h2 id="work-title">Selected projects.</h2>
+                </div>
+                <p>From research and interface design to working software, built around practical problems.</p>
+            </div>
+
+            <article class="featured-project" id="focusflow">
+                <figure class="project-image">
+                    <img loading="lazy" decoding="async" alt="FocusFlow mobile app interface showing focus sessions, tasks, progress and settings"
+                        height="992" src="assets/focusflow-screens.webp" width="1586" />
+                </figure>
+                <div class="featured-body">
+                    <p class="project-meta"><span class="status">Implemented app</span> <span>2026</span></p>
+                    <h3>FocusFlow</h3>
+                    <p class="project-subtitle">Digital wellbeing &amp; productivity</p>
+                    <p>I researched the distractions students and freelancers face, designed the experience in Figma and
+                        built a native Android app for intentional focus sessions.</p>
+                    <ul aria-label="Technologies" class="tool-list">
+                        <li>Java</li>
+                        <li>XML</li>
+                        <li>SQLite</li>
+                        <li>SharedPreferences</li>
+                        <li>Figma</li>
+                    </ul>
+                    <details>
+                        <summary>Project case study</summary>
+                        <div class="case-summary">
+                            <p><strong>Problem:</strong> Students and freelancers struggle to manage distractions and maintain intentional focus sessions.</p>
+                            <p><strong>My approach:</strong> Interviewed users, compared existing products, mapped session flows and created a Figma component library and high-fidelity prototype.</p>
+                            <p><strong>Implementation:</strong> Built customisable timers, ambient sounds and focus statistics in native Android. SQLite and SharedPreferences store data and preferences offline.</p>
+                            <p><strong>Outcome:</strong> Implemented an Android app; the source repository is linked below.</p>
+                        </div>
+                    </details>
+                    <a class="text-link" href="https://github.com/Huda-Taher-Lulu/FocusFlowFinalProject"
+                        rel="noopener noreferrer" target="_blank">View repository <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+
+            <div class="project-grid">
+                <article class="project" id="dukkani">
+                    <figure class="project-image"><img decoding="async"
+                            alt="Dukkani retail point-of-sale and inventory management app: interface and brand showcase"
+                            height="992" loading="lazy" src="assets/dukkani-showcase.webp" width="1586" /></figure>
+                    <div class="project-content">
+                        <p class="project-meta">Android capstone · In development</p>
+                        <h3>Dukkani</h3>
+                        <p>An Arabic-first point-of-sale and inventory app for merchants in Gaza, co-developed with Banan as a two-student Android capstone. My role includes database foundation, Room architecture and invoice data workflows.</p>
+                        <ul class="tool-list">
+                            <li>Java</li>
+                            <li>Room</li>
+                            <li>Android</li>
+                        </ul><a class="text-link" href="https://github.com/Huda-Taher-Lulu/gaza-pos-220253814-220255224"
+                            rel="noopener noreferrer" target="_blank">Project repository (access may be restricted) <span
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="project" id="squad">
+                    <figure class="project-image">
+                        <img decoding="async" alt="SQUAD Android project screenshot" height="992" loading="lazy"
+                            src="assets/squad-screens.webp" width="1586" />
+                    </figure>
+                    <div class="project-content">
+                        <p class="project-meta"><span class="status">Completed coursework</span><span>2026</span></p>
+                        <h3>SQUAD</h3>
+                        <p class="project-subtitle">Local player management</p>
+                        <p>Android coursework implementing a player list and add-player screen with team assignment,
+                            photo input and local persistence.</p>
+                        <ul class="tool-list">
+                            <li>Java</li>
+                            <li>Room</li>
+                            <li>LiveData</li>
+                        </ul>
+                        <details>
+                            <summary>My contribution</summary>
+                            <p>Implemented the list and input flows using the course's Room database architecture, with
+                                a repository and ViewModel. Added photo selection, validation, search and team
+                                filtering. The app was tested on an Android device.</p>
+                            <p>University coursework; no public repository link supplied.</p>
+                        </details>
+                    </div>
+                </article>
+                <article class="project" id="salam">
+                    <figure class="project-image">
+                        <img decoding="async" alt="Salam mental wellbeing mobile app interface and activities" height="992"
+                            loading="lazy" src="assets/salam-screens.webp" width="1586" />
+                    </figure>
+                    <div class="project-content">
+                        <p class="project-meta"><span class="status">Design prototype</span><span>2023 &amp; 2026</span>
+                        </p>
+                        <h3>Salam <span class="arabic" dir="rtl" lang="ar">سلام</span></h3>
+                        <p class="project-subtitle">Mental wellbeing</p>
+                        <p>Co-created a self-assessment and daily wellbeing concept, reaching the final of the A.M.
+                            Qattan Foundation's November Hackathon in 2023.</p>
+                        <ul class="tool-list">
+                            <li>Figma</li>
+                            <li>UX research</li>
+                            <li>Accessibility</li>
+                        </ul>
+                        <details>
+                            <summary>My contribution &amp; evolution</summary>
+                            <p>Co-designed a prototype with personalised daily tasks and a way to contact mental health
+                                professionals. In 2026 I independently revisited the design for UCAS, analysing
+                                competitors, developing personas and user stories, mapping information architecture and
+                                defining accessibility guidelines.</p>
+                        </details>
+                        <a class="text-link"
+                            href="https://www.figma.com/design/3MNxYMorkBFwf0zB1gsV4p/%D8%B3%D9%84%D8%A7%D9%85---%D9%85%D8%AD%D8%AF%D8%AB?node-id=0-1&amp;t=PVDeNpDDO0VSgyjz-1"
+                            rel="noopener noreferrer" target="_blank">View Figma design <span
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="project" id="labena">
+                    <figure class="project-image">
+                        <img decoding="async" alt="Labena app screens" height="992" loading="lazy" src="assets/labena-screens.webp"
+                            width="1586" />
+                    </figure>
+                    <div class="project-content">
+                        <p class="project-meta"><span class="status">In development</span><span>2026</span></p>
+                        <h3>Labena <span class="arabic" dir="rtl" lang="ar">لَبِنة</span></h3>
+                        <p class="project-subtitle">Personalised mathematics learning</p>
+                        <p>Independent design and Android development for Palestinian fourth-grade pupils. Created 87
+                            Figma screens across 12 sections around an assessment-guided learning path.</p>
+                        <ul class="tool-list">
+                            <li>Figma</li>
+                            <li>Java</li>
+                            <li>XML</li>
+                        </ul>
+                        <details>
+                            <summary>My contribution &amp; progress</summary>
+                            <p>Designed visual explanations, contextual hints and practice activities. Implemented and
+                                tested the splash and login screens on an Android device. The full learning application
+                                is not yet complete.</p>
+                        </details>
+                        <a class="text-link"
+                            href="https://www.figma.com/design/AbhVFD3RqH4A6OXEl8JdMk/Labena--2nd-year-project----Huda-Lulu?node-id=0-1"
+                            rel="noopener noreferrer" target="_blank">View Figma design <span
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="project" id="legal-guide">
+                    <figure class="project-image"><img decoding="async"
+                            alt="Your Legal Guide interactive legal-awareness website and interface showcase"
+                            height="992" loading="lazy" src="assets/legal-guide-showcase.webp" width="1586" /></figure>
+                    <div class="project-content">
+                        <p class="project-meta">Ensaf hackathon · Interactive prototype</p>
+                        <h3>Your Legal Guide</h3>
+                        <p>A guided legal-awareness prototype that helps displaced people understand their rights,
+                            identify next steps and request anonymous consultations.</p>
+                        <ul class="tool-list">
+                            <li>UX design</li>
+                            <li>Prototyping</li>
+                            <li>Social impact</li>
+                        </ul><a class="text-link" href="https://haqqak-ensaf-demo-27.burlyfawn9.chatgpt.site/"
+                            rel="noopener noreferrer" target="_blank">Explore the prototype <span
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="project" id="qatra">
+                    <figure class="project-image">
+                        <img decoding="async" alt="Qatra Arabic blood donation coordination dashboard" height="992" loading="lazy"
+                            src="assets/qatra-dashboard.webp" width="1586" />
+                    </figure>
+                    <div class="project-content">
+                        <p class="project-meta"><span class="status">Working website · testing</span><span>2026</span>
+                        </p>
+                        <h3>Qatra <span class="arabic" dir="rtl" lang="ar">قطرة</span></h3>
+                        <p class="project-subtitle">Blood donation coordination</p>
+                        <p>UI/UX designer in an eight-person Code Map 2 team. Designed workflows connecting donors,
+                            blood banks, hospitals and the Ministry of Health.</p>
+                        <ul class="tool-list">
+                            <li>Figma</li>
+                            <li>User research</li>
+                            <li>Prototyping</li>
+                        </ul>
+                        <details>
+                            <summary>Project case study</summary>
+                            <div class="case-summary">
+                                <p><strong>Problem:</strong> Donors, blood banks, hospitals and the Ministry of Health need a coordinated way to manage blood donation.</p>
+                                <p><strong>My role:</strong> One of two UI/UX designers in an eight-person team. Researched needs and designed information architecture, wireframes and interactive Figma screens.</p>
+                                <p><strong>Implementation:</strong> Collaborated with developers to translate our design into the working website.</p>
+                                <p><strong>Outcome:</strong> Presented at the final showcase. Ministry of Health representatives expressed willingness to adopt it in Gaza; testing is ongoing and adoption is not confirmed.</p>
+                            </div>
+                        </details>
+                        <a class="text-link" href="https://qatra-frontend-2-439bslp4c-qatra4.vercel.app/"
+                            rel="noopener noreferrer" target="_blank">Visit website (preview) <span
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+            <div class="project-archive">
+                <details class="archive-item early-work">
+                    <summary><span>Earlier technology work</span><span>2021&ndash;2022</span></summary>
+                    <div class="archive-content">
+                        <img decoding="async" alt="AxiDraw pen plotter project presentation" height="806" loading="lazy" src="assets/axi-draw-robot.webp" width="1438" />
+                        <div>
+                            <p><strong>2022 &middot; Robotics:</strong> Co-built line-following and remote-controlled ball-collector robots at A.M. Qattan Foundation using Arduino, sensors, Bluetooth and 3D-printed parts.</p>
+                            <p><strong>2021 &middot; Robotics:</strong> Co-built and programmed an AxiDraw-style pen plotter; demonstrated all three machines at annual exhibitions.</p>
+                            <p><strong>2021 &middot; GenU Hackathon finalist:</strong> Designed Your Educational Counselor, a Figma prototype for scheduling, prioritising tasks and online teacher consultations.</p>
+                            <p><strong>2021 &middot; First place:</strong> Built educational COVID-19 awareness games with MIT App Inventor in Grade 9; won the Safety Ambassadors interschool competition.</p>
+                        </div>
+                    </div>
+                </details>
             </div>
         </section>
         <!-- Leadership and entrepreneurship -->
@@ -556,7 +521,7 @@
             </div>
             <article class="fellowship">
                 <figure class="fellowship-photo">
-                    <img alt="Huda teaching a documentary filmmaking workshop to participants in Gaza" height="960"
+                    <img decoding="async" alt="Huda teaching a documentary filmmaking workshop to participants in Gaza" height="960"
                         loading="lazy" src="assets/connecther-workshop.jpeg" width="1280" />
                 </figure>
                 <div>
@@ -602,8 +567,8 @@
                     <details>
                         <summary>Photo from my volunteer work</summary>
                         <div class="media-single">
-                            <figure><img alt="Laptop and identification badge at the UCAS student support workspace"
-                                    height="944" loading="lazy" src="assets/ucas-volunteering.png" width="1136" />
+                            <figure><img decoding="async" alt="Laptop and identification badge at the UCAS student support workspace"
+                                    height="944" loading="lazy" src="assets/ucas-volunteering.webp" width="1136" />
                                 <figcaption>UCAS student support</figcaption>
                             </figure>
                         </div>
@@ -641,8 +606,8 @@
                         target="_blank">Visit the live catalogue <span aria-hidden="true">↗</span></a>
                 </div>
                 <div class="venture-preview">
-                    <figure><img alt="Elaff handmade floral gift catalogue and product photography" height="992"
-                            loading="lazy" src="assets/elaFF Handmade Floral Gift Catalog.png" width="1586" />
+                    <figure><img decoding="async" alt="Elaff handmade floral gift catalogue and product photography" height="992"
+                            loading="lazy" src="assets/elaff-catalogue.webp" width="1586" />
                         <figcaption>Elaff catalogue &amp; handmade floral gifts</figcaption>
                     </figure>
                 </div>
@@ -662,20 +627,15 @@
                     <p>I combine programming, product design, media and business, with a particular interest in making
                         education and information more accessible.</p>
                 </div>
-                <div class="about-intro">
-                    <figure><img alt="Huda Taher Lulu" height="1254" loading="lazy" src="assets/huda-profile.jpeg"
-                            width="1254" /></figure>
+                <div class="about-intro about-intro-compact">
                     <div>
-                        <p class="handwritten">A little more about me</p>
                         <h3>Curious by nature, creative by choice.</h3>
-                        <p>I study mobile application development and business administration, building thoughtful
-                            digital products and telling human stories through film. My work connects technology,
-                            creativity and access to education and information.</p><a class="text-link" download=""
-                            href="assets/Huda-Taher-Lulu-CV.docx">Download my CV <span aria-hidden="true">↓</span></a>
+                        <p>I study mobile application development at UCAS while pursuing Business Administration online. My work connects technology, design and documentary storytelling to make education and information more accessible.</p>
                     </div>
                 </div>
-                <div class="education">
+                <div class="education" id="education">
                     <h3>Education</h3>
+                    <p class="education-context">I pursue two university programmes in parallel: technology at UCAS in Gaza and Business Administration online at University of the People. I completed Tawjihi after independently studying both the Palestinian and Egyptian Al-Azhar curricula.</p>
                     <table role="table">
                         <caption class="visually-hidden">Academic qualifications, periods and achievements</caption>
                         <thead role="rowgroup">
@@ -725,8 +685,7 @@
                     <div>
                         <p class="eyebrow">Competitive programming · 2026</p>
                         <h3>IEEEXtreme</h3>
-                        <p>Nominated by UCAS for the 24-hour competition with ApexTeam. Worked with teammates to solve
-                            all problems using Java and C++.</p>
+                        <p>Nominated by UCAS for the 24-hour competition with ApexTeam. Collaborated with teammates on algorithmic problem-solving in Java and C++.</p>
                         <div class="rank-grid">
                             <div><strong>996.38</strong><span>Points</span></div>
                             <div><strong>1,045</strong><span>of 8,683 teams worldwide</span></div>
@@ -737,12 +696,12 @@
                             contest closed.</p>
                     </div>
                     <div class="competition-media">
-                        <figure><img alt="Huda participating in the IEEEXtreme programming competition" height="1080"
+                        <figure><img decoding="async" alt="Huda participating in the IEEEXtreme programming competition" height="1080"
                                 loading="lazy" src="assets/ieeextreme-participation.jpeg" width="1350" /></figure>
                         <details>
                             <summary>Competition badges</summary>
                             <div class="media-single">
-                                <figure><img alt="Two participant badges for the IEEEXtreme competition" height="675"
+                                <figure><img decoding="async" alt="Two participant badges for the IEEEXtreme competition" height="675"
                                         loading="lazy" src="assets/ieeextreme-team.jpeg" width="617" />
                                     <figcaption>IEEEXtreme participant badges</figcaption>
                                 </figure>
@@ -765,8 +724,7 @@
                         </div>
                         <div>
                             <h4>Film &amp; visual design</h4>
-                            <p>Premiere Pro, Photoshop, Illustrator, InDesign, Canva, CapCut, InShot; direction,
-                                production, editing and storytelling.</p>
+                            <p>Premiere Pro, Photoshop, Illustrator and InDesign; direction, production, editing and storytelling.</p>
                         </div>
                         <div>
                             <h4>Creative technology</h4>
@@ -775,15 +733,12 @@
                         </div>
                         <div>
                             <h4>Collaboration</h4>
-                            <p>Team coordination, workshop facilitation, mentoring, public speaking, project planning
-                                and creative problem-solving; Microsoft Office, Google Workspace, Meta Business Suite.
+                            <p>Team coordination, workshop facilitation, mentoring, public speaking, project planning and creative problem-solving.
                             </p>
                         </div>
                         <div>
                             <h4>Languages</h4>
-                            <p>Arabic — native<br />English — CEFR B2<br />French — A1<br /><a
-                                    href="https://certs.duolingo.com/2cwp2cgt3yb6jowm" rel="noopener noreferrer"
-                                    target="_blank">DET: 120 overall, 135 speaking ↗</a> (Jan 2026)</p>
+                            <p>Arabic &mdash; native<br />English &mdash; B2<br />French &mdash; A1<br /><a href="#language-proficiency">Verified English test scores &#8599;</a></p>
                         </div>
                     </div>
                 </div>
@@ -825,8 +780,8 @@
                     <h3>Beyond software</h3>
                     <div class="creative-grid">
                         <article>
-                            <figure><img alt="A montage of Huda’s presenting and media work" height="395" loading="lazy"
-                                    src="assets/tv-presenting.png" width="1446" /></figure>
+                            <figure><img decoding="async" alt="A montage of Huda’s presenting and media work" height="395" loading="lazy"
+                                    src="assets/tv-presenting.webp" width="1446" /></figure>
                             <h4>Broadcasting &amp; presenting</h4>
                             <p>Weekly educational guest on Al-Quds Radio and presenter of the recurring children's
                                 segment “With Huda” as Maryam Asks moved to Al-Quds Today TV (2019–2023).</p>
@@ -836,21 +791,20 @@
                                     aria-hidden="true">↗</span></a>
                         </article>
                         <article>
-                            <figure><img alt="Soul Band Company visual identity and logo design sample" height="850"
-                                    loading="lazy" src="assets/soul-band-logo.png" width="1502" /></figure>
+                            <figure><img decoding="async" alt="Soul Band Company visual identity and logo design sample" height="850"
+                                    loading="lazy" src="assets/soul-band-logo.webp" width="1502" /></figure>
                             <h4>Graphic design &amp; creative practice</h4>
                             <p>Created visual identities, brochures, flyers and social graphics during design training.
-                                I also hold a Palestinian Karate Federation blue belt and enjoy painting, crochet,
-                                creative writing and cycling.</p>
+                                Outside design, I enjoy creative arts and hold a Palestinian Karate Federation blue belt.</p>
                             <details>
                                 <summary>More graphic design samples</summary>
                                 <div class="media-gallery">
-                                    <figure><img alt="Beats-inspired headphone brochure layout design sample"
-                                            height="851" loading="lazy" src="assets/beats-brochure.png" width="1502" />
+                                    <figure><img decoding="async" alt="Beats-inspired headphone brochure layout design sample"
+                                            height="851" loading="lazy" src="assets/beats-brochure.webp" width="1502" />
                                         <figcaption>Headphone brochure</figcaption>
                                     </figure>
-                                    <figure><img alt="Blue and white business card design sample" height="831"
-                                            loading="lazy" src="assets/generative-business-card.png" width="1502" />
+                                    <figure><img decoding="async" alt="Blue and white business card design sample" height="831"
+                                            loading="lazy" src="assets/generative-business-card.webp" width="1502" />
                                         <figcaption>Business card design</figcaption>
                                     </figure>
                                 </div>
@@ -863,7 +817,7 @@
             </div>
         </section>
 
-<article class="language-card">
+<article class="language-card" id="language-proficiency">
 
     <div class="language-header">
 
@@ -882,7 +836,7 @@
             <p>Overall score · CEFR B2</p>
         </div>
 
-        <img class="duo-character"
+        <img loading="lazy" decoding="async" class="duo-character"
              src="assets/duo.jpg"
              alt="Duolingo owl mascot">
 
@@ -939,14 +893,13 @@
                             rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a
                             href="https://www.behance.net/Huda_Lulu" rel="noopener noreferrer" target="_blank">Behance
                             ↗</a></div>
-                    <a class="button secondary" download="" href="assets/Huda-Taher-Lulu-CV.docx">Download CV <span
+                    <a class="button secondary" download="" href="assets/Huda-Taher-Lulu-CV.pdf">Download CV (PDF) <span
                             aria-hidden="true">↓</span></a>
                 </div>
                 <form action="mailto:hudatlulu@gmail.com" aria-describedby="form-note" enctype="text/plain"
                     id="contact-form" method="post">
                     <h3>Write a message</h3>
-                    <p class="small-note" id="form-note">This form opens a draft in your email app. It does not submit
-                        to a server. Fields marked * are required.</p>
+                    <p class="small-note" id="form-note">Choose your email app or Gmail to open a draft. Review and send it yourself; this form does not submit to a server.</p>
                     <div class="form-row">
                         <div><label for="name">Full name *</label><input autocomplete="name" id="name" name="name"
                                 required="" type="text" /></div>
@@ -964,6 +917,7 @@
                     <textarea id="message" name="message" required="" rows="5"></textarea>
                     <button class="button primary" type="submit">Open email draft <span
                             aria-hidden="true">↗</span></button>
+                    <button class="button secondary webmail-button" type="button" id="open-gmail">Open Gmail draft &#8599;</button>
                     <p id="form-status" role="status"></p>
                     <noscript>
                         <p>Please email <a href="mailto:hudatlulu@gmail.com">hudatlulu@gmail.com</a> directly if
@@ -975,8 +929,8 @@
     </main>
     <footer class="site-footer">
         <div class="container footer-inner">
-            <div><a class="brand" href="#home">huda<span>.</span><i aria-hidden="true">✦</i></a>
-                <p>Made with curiosity &amp; a little magic.<br />© 2026 Huda Taher Lulu · Gaza, Palestine</p>
+            <div><a class="brand" href="#home"><img class="brand-mark" src="assets/brand-mark.svg" alt="Huda" width="5614" height="1788" /><i aria-hidden="true">✦</i></a>
+                <p>Made with curiosity &amp; a little magic.<br />© 2027 Huda Taher Lulu · Gaza, Palestine</p>
             </div><a class="text-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
         </div>
     </footer>

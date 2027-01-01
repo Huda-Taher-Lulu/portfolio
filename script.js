@@ -19,18 +19,30 @@
 
   const form = document.querySelector('#contact-form');
   if (form) {
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      if (!form.reportValidity()) return;
+    const status = document.querySelector('#form-status');
+    const draftValues = () => {
+      if (!form.reportValidity()) return null;
       const values = new FormData(form);
       const topic = String(values.get('topic') || 'General enquiry');
       const name = String(values.get('name') || '');
       const email = String(values.get('email') || '');
       const message = String(values.get('message') || '');
       const body = `Hello Huda,\n\n${message}\n\nBest,\n${name}\n${email}`;
-      const draft = `mailto:hudatlulu@gmail.com?subject=${encodeURIComponent(topic)}&body=${encodeURIComponent(body)}`;
-      document.querySelector('#form-status').textContent = 'Opening your email app with a draft. Review it before sending.';
-      window.location.href = draft;
+      return { subject: encodeURIComponent(topic), body: encodeURIComponent(body) };
+    };
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const draft = draftValues();
+      if (!draft) return;
+      status.textContent = 'Opening your email app with a draft. Review it before sending.';
+      window.location.href = `mailto:hudatlulu@gmail.com?subject=${draft.subject}&body=${draft.body}`;
+    });
+    const gmail = document.querySelector('#open-gmail');
+    if (gmail) gmail.addEventListener('click', () => {
+      const draft = draftValues();
+      if (!draft) return;
+      status.textContent = 'Opening Gmail with a draft. Review it before sending.';
+      window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=hudatlulu%40gmail.com&su=${draft.subject}&body=${draft.body}`, '_blank', 'noopener,noreferrer');
     });
   }
 })();
